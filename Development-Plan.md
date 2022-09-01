@@ -1,5 +1,25 @@
+The application will be implemented in 3 iterations. Each iteration has a duration of 1 week.
+
 ## Timeline
-To be edit.
+| Iteration | Features|
+|:---------:|---------|
+|     1     | Display a list of the most recent poll questions.|
+|           | Each poll question is linked to a page that displays the question and a list of choices.|
+|           | Visitor can choose a poll question and vote on it. His/her vote is counted toward the total.|
+|           | Visitor can see the total votes for each choice on a poll question after voting.|
+|           | Every poll has a publication date (start date) and is only visible on or after that date.|
+|           | The poll questions and responses are saved in a database.|
+|           | The administrator has the ability to add or modify poll questions and choices.|
+|     2     | To be add.|
+|     3     | To be add.|
+
+# Milestones
+| Iteration | Features|
+|:---------:|---------|
+|     1     | Application displays a list of active polls and allows voting on each poll.|
+|           | Application shows total "votes" for each choice in a poll. The outcomes are persistent across restarts.|
+|     2     | To be add.|
+|     3     | To be add.|
 
 ## Software Process
 * Iteration plan with goal, milestones, and tasks updated before start of each iteration
@@ -17,5 +37,6 @@ To be edit.
 * `Github Project` for backlog, tasks, and work management.
 * `PyCharm` and `VSCode` for coding.
 * To be add.
+
 ## Open Issues
 To be edit.

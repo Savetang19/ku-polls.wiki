@@ -4,10 +4,12 @@ To be edit.
 ## Features
 To be edit.
 
+## Milestone
+
 ## Tasks
 All tasks were recorded on the [Project Board for Iteration 1](https://github.com/Savetang19/ku-polls/projects).
 
-## Evaluation Criteria
+## Acceptance Criteria
 To be edit.
 
 ## Retrospective Summary

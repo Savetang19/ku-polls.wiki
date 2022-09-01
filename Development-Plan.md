@@ -13,7 +13,7 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |     2     | To be add.|
 |     3     | To be add.|
 
-# Milestones
+### Milestones
 | Iteration | Features|
 |:---------:|---------|
 |     1     | Application displays a list of active polls and allows voting on each poll.|

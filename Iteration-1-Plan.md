@@ -1,5 +1,5 @@
 ## Goal
-To be edit.
+A workable web app that displays poll questions and allows visitors to select a poll question from a list of responses. The application displays the correct number of "votes" for each choice in the selected poll question. The results are retained even if the application is restarted.
 
 ## Features
 1. Display a list of the most recent poll questions.

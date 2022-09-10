@@ -1,5 +1,5 @@
 ## Goal
-To be edit.
+Improve the navigation and page layout, add an end date to a poll, and add some useful methods so that views can query a poll using methods rather than directly testing attributes.
 
 ## Features
 To be edit.

@@ -10,7 +10,16 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           | Every poll has a publication date (start date) and is only visible on or after that date.|
 |           | The poll questions and responses are saved in a database.|
 |           | The administrator has the ability to add or modify poll questions and choices.|
-|     2     | To be add.|
+|     2     | A poll has an end date. There will be no voting after the end date.|
+|           | Question has methods for `is_published` and `can_vote` with unit tests.|
+|           |   |
+|           |   |
+|           |   |
+|           |   |
+|           |   |
+|           |   |
+|           |   |
+|           |   |
 |     3     | To be add.|
 
 ### Milestones

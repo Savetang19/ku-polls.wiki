@@ -37,6 +37,3 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 * `Github Project` for backlog, tasks, and work management.
 * `PyCharm` and `VSCode` for coding.
 * To be add.
-
-## Open Issues
-To be edit.

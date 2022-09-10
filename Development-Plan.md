@@ -12,14 +12,13 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           | The administrator has the ability to add or modify poll questions and choices.|
 |     2     | A poll has an end date. There will be no voting after the end date.|
 |           | Question has methods for `is_published` and `can_vote` with unit tests.|
-|           |   |
-|           |   |
-|           |   |
-|           |   |
-|           |   |
-|           |   |
-|           |   |
-|           |   |
+|           | Navigation: From any page, the visitor can return to the polls list screen or view the results without voting.|
+|           | Navigation: The polls index allows visitors to navigate directly to the poll results page.|
+|           | If visitors enters the URL of an unpublished poll, they will be redirected to the polls list page.|
+|           | Keep sensitive configuration data separate from code.|
+|           | Automate running of unit tests. |
+|           | Add code coverage to measure how well unit tests cover our code.|
+|           | Improve the formatting of the poll detail and poll results pages. Sort things into columns.|
 |     3     | To be add.|
 
 ### Milestones
@@ -27,7 +26,9 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |:---------:|---------|
 |     1     | Application displays a list of active polls and allows voting on each poll.|
 |           | Application shows total "votes" for each choice in a poll. The outcomes are persistent across restarts.|
-|     2     | To be add.|
+|     2     | A poll's end date is enforced.|
+|           | From any page, the user can easily return to the polls list. It is not necessary to use the browser's "Back" button.|
+|           | If a URL to an unpublished poll is entered, the visitor is redirected to the polls list page.|
 |     3     | To be add.|
 
 ## Software Process

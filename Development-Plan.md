@@ -19,7 +19,13 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           | Automate running of unit tests. |
 |           | Add code coverage to measure how well unit tests cover our code.|
 |           | Improve the formatting of the poll detail and poll results pages. Sort things into columns.|
-|     3     | To be add.|
+|     3     | To vote, the visitor must first authenticate (log in).|
+|           |  |
+|           |  |
+|           |  |
+|           |  |
+|           |  |
+|           |  |
 
 ### Milestones
 | Iteration | Features|

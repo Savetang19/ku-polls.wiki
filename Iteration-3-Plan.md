@@ -1,5 +1,5 @@
 ## Goal
-To be edit.
+The polls app has visitor authentication and allow each visitor only 1 vote per poll. Visitors can log in/log out and only an authenticated (logged in) user can submit a vote.
 
 ## Features
 To be edit.

@@ -20,12 +20,12 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |           | Add code coverage to measure how well unit tests cover our code.|
 |           | Improve the formatting of the poll detail and poll results pages. Sort things into columns.|
 |     3     | To vote, the visitor must first authenticate (log in).|
-|           |  |
-|           |  |
-|           |  |
-|           |  |
-|           |  |
-|           |  |
+|           | Unauthenticated visitors cannot vote, and poll detail page has a link to login page. |
+|           | Anyone can view the list of polls and poll results (same as before) |
+|           | Each visitor has only one vote per poll question. |
+|           | The visitor can change his/her vote on a poll during the voting period, and his/her new vote replaces old vote. |
+|           | If a user selects a poll he already voted for, the list of choices shows which choice he/she previously selected. |
+|           | Add a link to “Login” or “Logout” to the polls index page. |
 
 ### Milestones
 | Iteration | Features|
@@ -35,7 +35,8 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 |     2     | A poll's end date is enforced.|
 |           | From any page, the user can easily return to the polls list. It is not necessary to use the browser's "Back" button.|
 |           | If a URL to an unpublished poll is entered, the visitor is redirected to the polls list page.|
-|     3     | To be add.|
+|     3     | Users can login and logout. |
+|           | Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll. |
 
 ## Software Process
 * Iteration plan with goal, milestones, and tasks updated before start of each iteration

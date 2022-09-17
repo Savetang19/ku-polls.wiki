@@ -19,4 +19,9 @@ Improve the navigation and page layout, add an end date to a poll, and add some 
 All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/Savetang19/projects/2/views/3).
 
 ## Retrospective Summary
-To be summarize.
+### What went right?
+The polls app can run the server normally and has some additional features to improve the visitor experience. 
+### What went wrong?
+During the work, I took longer than expected to implement some features because I had to relearn about django stuff.
+### What have I learned?
+I've learned more about UI (HTML & CSS) and how to deal with errors.

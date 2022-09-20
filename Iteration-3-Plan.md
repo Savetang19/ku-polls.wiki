@@ -18,4 +18,9 @@ The polls app has visitor authentication and allow each visitor only 1 vote per 
 All tasks were recorded on the [Project Board for Iteration 3](https://github.com/users/Savetang19/projects/2/views/4).
 
 ## Retrospective Summary
-To be summarize.
+### What went right?
+The polls app can run the server normally and has some extra features to improve the visitor experience, such as the ability for visitors to login/logout and create their own account (signup).
+### What went wrong?
+During the work, I took longer than expected to implement some features because I had to relearn about django stuff.
+### What have I learned?
+I've learned more about UI (HTML & CSS) and how to deal with errors.
